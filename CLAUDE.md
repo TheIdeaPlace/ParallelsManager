@@ -57,6 +57,6 @@ Release notes are for users: what they'll notice, with the menu path and the key
 **Added**, **Changed**, **Fixed**, then **Reporting Issues**, **Downloads**, **Requirements** and the
 independence line.
 
-Signing secrets come from `~/Documents/GitHub/The-Idea-Place-Projects/signing` (`repos.json`,
-`sync-secrets.py`), never by hand. Commit messages are one plain-English sentence about the
+Signing secrets come from the `signing/` folder of the projects repo
+(kellylford/The-Idea-Place-Projects: `repos.json`, `sync-secrets.py`), never by hand. Commit messages are one plain-English sentence about the
 user-visible change, with issue numbers.
